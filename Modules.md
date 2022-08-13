@@ -71,7 +71,7 @@ export default function (ctx) {
 then to import:
 
 ```javascript
-import randomSquare from './modules/square.js';
+import randomSquare from './modules/square.js';  // randomSquare could have any name
 ```
 
 which is short for
@@ -79,3 +79,40 @@ which is short for
 ```javascript
 import {default as randomSquare} from './modules/square.js';
 ```
+
+## Nameing conflicts
+
+```javascript
+export {
+  function1 as newFunctionName,
+  function2 as anotherNewFunctionName
+};
+
+---
+
+import { newFunctionName, anotherNewFunctionName } from './modules/module.js';
+```
+
+```javascript
+export { function1, function2 };
+
+---
+
+import {
+  function1 as newFunctionName,
+  function2 as anotherNewFunctionName,
+} from './modules/module.js';
+```
+
+## Module objects
+
+```javascript
+import * as Module from './modules/module.js';
+
+Module.function1();
+Module.function2();
+```
+
+## Links
+
+- [mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
