@@ -113,6 +113,24 @@ Module.function1();
 Module.function2();
 ```
 
+## Aggregating modules
+
+```javascript
+export * from 'x.js'
+export { name } from 'x.js'
+```
+
+## Top level await
+
+We're using the keyword await before specifying the constant colors to export. This means any other modules which include this one will wait until colors has been downloaded and parsed before using it. However it won't block _other_ modules being loaded.:
+
+```javascript
+const colors = fetch('../data/colors.json')
+  .then((response) => response.json());
+
+export default await colors;
+```
+
 ## Links
 
 - [mozilla.org](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
