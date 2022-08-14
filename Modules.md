@@ -1,5 +1,3 @@
-# Modules
-
 Use of native JavaScript modules is dependent on the [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) and [export](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export) statements.
 
 Module files can have `.js` or `.mjs` ending. [Some](https://v8.dev/features/modules#mjs) recommend to use `.mjs` endings.
