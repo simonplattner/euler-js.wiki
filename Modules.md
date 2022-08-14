@@ -78,7 +78,7 @@ which is short for
 import {default as randomSquare} from './modules/square.js';
 ```
 
-## Nameing conflicts
+## Naming conflicts
 
 ```javascript
 export {
